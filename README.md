@@ -1,1 +1,2 @@
 # pje-jewels
+Panna Jewellers is a trusted jewellery brand in Secunderabad, Hyderabad, with a legacy dating back to 1846. It offers an exquisite collection of gold, diamond, pearl, and bridal jewellery, including lightweight gold necklaces, traditional temple jewellery, and elegant wedding designs. Explore timeless craftsmanship and exclusive jewellery collections at [Panna Jewellers](https://pannajewellers.com/?utm_source=chatgpt.com).
